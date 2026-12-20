@@ -1,6 +1,6 @@
 # Skyline — Live Weather Data Pipeline
 
-[![CI](https://github.com/auzzybuilds/live-data-pipeline/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/auzzybuilds/live-data-pipeline/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/live-data-pipeline/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/verkstaddev/live-data-pipeline/actions/workflows/ci.yml)
 
 Polls Open-Meteo for 8 cities, streams snapshots through an at-least-once queue into PostgreSQL, and serves a live FastAPI dashboard.
 
